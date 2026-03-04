@@ -1,2 +1,5 @@
-# cvd_risk_scores_mcps
-Code for the paper: External validation and recalibration of cardiovascular risk scores for prediction of 10-year risk of fatal cardiovascular disease: a prospective, observational, population-based cohort analysis of adults in Mexico City
+# External validation and recalibration of cardiovascular risk scores for prediction of 10-year risk of fatal cardiovascular disease: a prospective, observational, population-based cohort analysis of adults in Mexico City
+
+Supplementary Material and Code for the paper "External validation and recalibration of cardiovascular risk scores for prediction of 10-year risk of fatal cardiovascular disease: a prospective, observational, population-based cohort analysis of adults in Mexico City" by Jerónimo Perezalonso-Espinosa, Daniel Ramírez-García & Omar Yaxmehen Bello-Chavolla et al.
+
+DATA AVAILABILITY: Data from the Mexico City Prospective Study are available to bona fide researchers. For more details, the study’s Data and Sample Sharing policy may be downloaded (in English or Spanish) from https://www.ctsu.ox.ac.uk/research/mcps. Available study data can be examined in detail through the study’s Data Showcase, available at https://datashare.ndph.ox.ac.uk/mexico/.
